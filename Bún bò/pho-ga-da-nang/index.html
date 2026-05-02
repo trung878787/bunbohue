@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phở Gà Ta Chính Gốc Hà Nội - Đà Nẵng</title>
+    <meta name="description" content="Thưởng thức Phở gà ta chính gốc Hà Nội tại Đà Nẵng. Nước dùng thanh ngọt, thịt gà dai ngon giữa lòng miền Trung.">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Phở Gà Ta Chính Gốc Hà Nội<br>Đến Với Đà Nẵng</h1>
+            <p class="slogan">Nước dùng thanh ngọt Thủ đô giữa biển xanh miền Trung</p>
+            <a href="#order" class="btn">Đặt Hàng Ngay</a>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Thực Đơn Nổi Bật</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&q=80" alt="Phở gà ta truyền thống">
+                <h3>Phở gà ta truyền thống</h3>
+                <p class="price">50.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&q=80" alt="Phở gà xé phay">
+                <h3>Phở gà xé phay</h3>
+                <p class="price">45.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&q=80" alt="Phở gà nấm hương">
+                <h3>Phở gà nấm hương</h3>
+                <p class="price">55.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1548943487-a2e4b43b4853?w=400&q=80" alt="Bún thang">
+                <h3>Bún thang</h3>
+                <p class="price">60.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627914972583-b9df52cda205?w=400&q=80" alt="Cháo gà">
+                <h3>Cháo gà ta</h3>
+                <p class="price">40.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400&q=80" alt="Bánh cuốn nhân gà">
+                <h3>Bánh cuốn nhân gà</h3>
+                <p class="price">35.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1544977464-32551be40854?w=400&q=80" alt="Nem chua rán">
+                <h3>Nem chua rán</h3>
+                <p class="price">40.000đ/chục</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&q=80" alt="Trứng ốp la">
+                <h3>Trứng chần/ốp la</h3>
+                <p class="price">10.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Trà đá">
+                <h3>Trà đá</h3>
+                <p class="price">5.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&q=80" alt="Nước chanh mật ong">
+                <h3>Nước chanh mật ong</h3>
+                <p class="price">20.000đ</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <h2>Đặt Hàng / Đặt Bàn</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Họ và tên" required>
+            <input type="tel" id="phone" placeholder="Số điện thoại" required>
+            <input type="time" id="time" required>
+            <select id="food" required>
+                <option value="" disabled selected>Chọn món chính</option>
+                <option value="pho-ga-truyen-thong">Phở gà ta truyền thống</option>
+                <option value="pho-ga-xe">Phở gà xé phay</option>
+                <option value="bun-thang">Bún thang</option>
+                <option value="khac">Khác (Ghi chú bên dưới)</option>
+            </select>
+            <textarea id="notes" placeholder="Ghi chú thêm..."></textarea>
+            <button type="submit" class="submit-btn">Gửi Đơn</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Địa chỉ:</strong> 78 Nguyễn Văn Linh, Hải Châu, Đà Nẵng</p>
+            <p><strong>Điện thoại:</strong> 0901 234 567</p>
+            <p><strong>Giờ mở cửa:</strong> 06:00 - 13:30 | 17:00 - 22:00</p>
+            <div class="socials">
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+        <p class="credit">Thiết kế bởi Minh Đỗ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

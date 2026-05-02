@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cơm Tấm Sài Gòn Xưa - Cố Đô Huế</title>
+    <meta name="description" content="Ngọt béo miền Nam trong lòng cố đô thơ mộng.">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Cơm Tấm Sài Gòn Xưa<br>Đến Với Cố Đô Huế</h1>
+            <p class="slogan">Ngọt béo miền Nam trong lòng cố đô thơ mộng</p>
+            <a href="#order" class="btn">Đặt Hàng Ngay</a>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Thực Đơn Nổi Bật</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627915570222-1d5d1c251d56?w=400&q=80" alt="Cơm tấm sườn nướng">
+                <h3>Cơm tấm sườn nướng</h3>
+                <p class="price">45.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1596404987163-95240c0340b8?w=400&q=80" alt="Cơm tấm đặc biệt">
+                <h3>Cơm tấm sườn bì chả trứng</h3>
+                <p class="price">75.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1601314002592-b8734bca6604?w=400&q=80" alt="Cơm tấm chả trứng">
+                <h3>Cơm tấm chả trứng</h3>
+                <p class="price">40.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1544977464-32551be40854?w=400&q=80" alt="Bì chả">
+                <h3>Cơm tấm bì chả</h3>
+                <p class="price">40.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1548943487-a2e4b43b4853?w=400&q=80" alt="Gỏi đu đủ">
+                <h3>Gỏi đu đủ tôm thịt</h3>
+                <p class="price">30.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1598514982205-f36b96d1e8dd?w=400&q=80" alt="Bánh bèo Huế">
+                <h3>Bánh bèo Huế</h3>
+                <p class="price">25.000đ/khay</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627914972583-b9df52cda205?w=400&q=80" alt="Nem lụi">
+                <h3>Nem lụi nướng sả</h3>
+                <p class="price">50.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&q=80" alt="Chả Huế">
+                <h3>Chả lụa Huế</h3>
+                <p class="price">15.000đ/cây</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Nước mắm ruốc">
+                <h3>Nước mắm pha ớt Huế</h3>
+                <p class="price">Miễn phí kèm món</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80" alt="Chè Huế">
+                <h3>Chè chuối nước cốt dừa</h3>
+                <p class="price">20.000đ</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <h2>Đặt Hàng / Đặt Bàn</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Họ và tên" required>
+            <input type="tel" id="phone" placeholder="Số điện thoại" required>
+            <input type="time" id="time" required>
+            <select id="food" required>
+                <option value="" disabled selected>Chọn món chính</option>
+                <option value="com-tam-suon">Cơm tấm sườn nướng</option>
+                <option value="com-tam-dac-biet">Cơm tấm đặc biệt</option>
+                <option value="com-tam-bicha">Cơm tấm bì chả</option>
+                <option value="khac">Khác (Ghi chú bên dưới)</option>
+            </select>
+            <textarea id="notes" placeholder="Ghi chú (VD: nhiều mỡ hành, sườn mỡ...)"></textarea>
+            <button type="submit" class="submit-btn">Gửi Đơn Ngay</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Địa chỉ:</strong> 89 Lê Lợi, TP. Huế</p>
+            <p><strong>Điện thoại:</strong> 0905 678 901</p>
+            <p><strong>Giờ mở cửa:</strong> 06:30 - 20:00</p>
+            <div class="socials">
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+        <p class="credit">Thiết kế bởi Minh Đỗ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

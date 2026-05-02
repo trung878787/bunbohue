@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bún Chả Hà Nội Chính Gốc - Sài Gòn</title>
+    <meta name="description" content="Hương vị bún chả Hà Nội chính gốc giữa lòng Sài Gòn. Chả nướng than hoa thơm lừng.">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Bún Chả Hà Nội Chính Gốc<br>Đến Với Sài Gòn</h1>
+            <p class="slogan">Hương vị Thủ đô giữa nhịp sống sôi động Nam Bộ</p>
+            <a href="#order" class="btn">Đặt Hàng Ngay</a>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Thực Đơn Nổi Bật</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1596404987163-95240c0340b8?w=400&q=80" alt="Bún chả truyền thống">
+                <h3>Bún chả truyền thống</h3>
+                <p class="price">50.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1596404987163-95240c0340b8?w=400&q=80" alt="Bún chả đặc biệt">
+                <h3>Bún chả đặc biệt</h3>
+                <p class="price">75.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1601314002592-b8734bca6604?w=400&q=80" alt="Bún chả giò">
+                <h3>Bún chả giò rế</h3>
+                <p class="price">55.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1544977464-32551be40854?w=400&q=80" alt="Nem chua rán">
+                <h3>Nem chua rán</h3>
+                <p class="price">45.000đ/chục</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1596404987163-95240c0340b8?w=400&q=80" alt="Chả cốm">
+                <h3>Chả cốm Hà Nội</h3>
+                <p class="price">40.000đ/phần</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400&q=80" alt="Bánh cuốn">
+                <h3>Bánh cuốn nhân thịt</h3>
+                <p class="price">35.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&q=80" alt="Trứng ốp la">
+                <h3>Trứng ốp la</h3>
+                <p class="price">10.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&q=80" alt="Nước mắm pha Bắc">
+                <h3>Nước mắm pha Bắc</h3>
+                <p class="price">Miễn phí kèm món</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Trà đá">
+                <h3>Trà đá/Trà sâm</h3>
+                <p class="price">10.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1559981881-229ef5e0e0bf?w=400&q=80" alt="Chè thập cẩm">
+                <h3>Chè thập cẩm Sài Gòn</h3>
+                <p class="price">20.000đ</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <h2>Đặt Hàng / Đặt Bàn</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Họ và tên" required>
+            <input type="tel" id="phone" placeholder="Số điện thoại" required>
+            <input type="time" id="time" required>
+            <select id="food" required>
+                <option value="" disabled selected>Chọn món chính</option>
+                <option value="bun-cha-truyen-thong">Bún chả truyền thống</option>
+                <option value="bun-cha-dac-biet">Bún chả đặc biệt</option>
+                <option value="bun-cha-gio">Bún chả giò</option>
+                <option value="khac">Khác (Ghi chú bên dưới)</option>
+            </select>
+            <textarea id="notes" placeholder="Ghi chú thêm (VD: thêm bún, không lấy hành...)"></textarea>
+            <button type="submit" class="submit-btn">Gửi Đơn Ngay</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Địa chỉ:</strong> 145 Nguyễn Thị Minh Khai, Quận 1, TP.HCM</p>
+            <p><strong>Điện thoại:</strong> 0903 456 789</p>
+            <p><strong>Giờ mở cửa:</strong> 10:00 - 22:00</p>
+            <div class="socials">
+                <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Tiktok</a>
+            </div>
+        </div>
+        <p class="credit">Thiết kế bởi Minh Đỗ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

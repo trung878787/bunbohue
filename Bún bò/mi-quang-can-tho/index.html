@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mì Quảng Chính Gốc - Cần Thơ</title>
+    <meta name="description" content="Đậm đà miền Trung trong lòng miền Tây sông nước.">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Mì Quảng Quảng Nam Chính Gốc<br>Giữa Sông Nước Cần Thơ</h1>
+            <p class="slogan">Đậm đà miền Trung trong lòng miền Tây sông nước</p>
+            <a href="#order" class="btn">Đặt Hàng Ngay</a>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Thực Đơn Nổi Bật</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627915570222-1d5d1c251d56?w=400&q=80" alt="Mì Quảng tôm thịt">
+                <h3>Mì Quảng tôm thịt</h3>
+                <p class="price">50.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&q=80" alt="Mì Quảng gà">
+                <h3>Mì Quảng gà ta</h3>
+                <p class="price">45.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1598514982205-f36b96d1e8dd?w=400&q=80" alt="Mì Quảng cá lóc">
+                <h3>Mì Quảng cá lóc miền Tây</h3>
+                <p class="price">55.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1601314002592-b8734bca6604?w=400&q=80" alt="Cao lầu mini">
+                <h3>Cao lầu mini</h3>
+                <p class="price">40.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1550455829-f41e1763af46?w=400&q=80" alt="Bánh tráng cuốn">
+                <h3>Bánh tráng cuốn thịt heo</h3>
+                <p class="price">60.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1548943487-a2e4b43b4853?w=400&q=80" alt="Gỏi sứa">
+                <h3>Gỏi sứa</h3>
+                <p class="price">70.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627914972583-b9df52cda205?w=400&q=80" alt="Bông điên điển xào">
+                <h3>Bông điên điển xào tép</h3>
+                <p class="price">50.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80" alt="Chè bắp">
+                <h3>Chè bắp Hội An</h3>
+                <p class="price">15.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&q=80" alt="Nước sâm bổ lượng">
+                <h3>Nước sâm bổ lượng</h3>
+                <p class="price">20.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Trà đá">
+                <h3>Trà đá</h3>
+                <p class="price">5.000đ</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <h2>Đặt Hàng / Đặt Bàn</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Họ và tên" required>
+            <input type="tel" id="phone" placeholder="Số điện thoại" required>
+            <input type="time" id="time" required>
+            <select id="food" required>
+                <option value="" disabled selected>Chọn món chính</option>
+                <option value="mi-quang-tom-thit">Mì Quảng tôm thịt</option>
+                <option value="mi-quang-ga">Mì Quảng gà</option>
+                <option value="mi-quang-ca-loc">Mì Quảng cá lóc</option>
+                <option value="khac">Khác (Ghi chú bên dưới)</option>
+            </select>
+            <textarea id="notes" placeholder="Ghi chú (VD: nhiều đậu phộng, ít nước...)"></textarea>
+            <button type="submit" class="submit-btn">Gửi Đơn Ngay</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Địa chỉ:</strong> 120 Đường 30/4, Ninh Kiều, Cần Thơ</p>
+            <p><strong>Điện thoại:</strong> 0904 567 890</p>
+            <p><strong>Giờ mở cửa:</strong> 06:00 - 21:00</p>
+            <div class="socials">
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+        <p class="credit">Thiết kế bởi Minh Đỗ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

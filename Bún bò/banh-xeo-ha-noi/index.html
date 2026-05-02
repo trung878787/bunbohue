@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bánh Xèo Tôm Nhảy Miền Tây - Phố Cổ Hà Nội</title>
+    <meta name="description" content="Thưởng thức Bánh Xèo Tôm Nhảy miền Tây chính gốc giữa lòng phố cổ Hà Nội.">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Bánh Xèo Tôm Nhảy Miền Tây<br>Giữa Phố Cổ Hà Nội</h1>
+            <p class="slogan">Giòn rụm miền Nam trong không gian nghìn năm Thăng Long</p>
+            <a href="#order" class="btn">Đặt Hàng Ngay</a>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Thực Đơn Nổi Bật</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627915570222-1d5d1c251d56?w=400&q=80" alt="Bánh xèo tôm nhảy">
+                <h3>Bánh xèo tôm nhảy</h3>
+                <p class="price">60.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627915570222-1d5d1c251d56?w=400&q=80" alt="Bánh xèo thịt heo">
+                <h3>Bánh xèo thịt heo</h3>
+                <p class="price">50.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627915570222-1d5d1c251d56?w=400&q=80" alt="Bánh khoái">
+                <h3>Bánh khoái miền Trung</h3>
+                <p class="price">55.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1550455829-f41e1763af46?w=400&q=80" alt="Gỏi cuốn tôm thịt">
+                <h3>Gỏi cuốn tôm thịt</h3>
+                <p class="price">15.000đ/cuốn</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1598514982205-f36b96d1e8dd?w=400&q=80" alt="Bún nước lèo">
+                <h3>Bún nước lèo</h3>
+                <p class="price">60.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1601314002592-b8734bca6604?w=400&q=80" alt="Chả giò">
+                <h3>Chả giò rế</h3>
+                <p class="price">40.000đ/phần</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1627915570222-1d5d1c251d56?w=400&q=80" alt="Nem nướng Ninh Hòa">
+                <h3>Nem nướng Ninh Hòa</h3>
+                <p class="price">55.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&q=80" alt="Nước mắm chua ngọt kiểu Bắc">
+                <h3>Nước mắm chua ngọt Bắc</h3>
+                <p class="price">Miễn phí kèm món</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Trà đá">
+                <h3>Trà đá vỉa hè</h3>
+                <p class="price">5.000đ</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80" alt="Chè đậu xanh">
+                <h3>Chè đậu xanh đánh</h3>
+                <p class="price">25.000đ</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <h2>Đặt Hàng / Đặt Bàn</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Họ và tên" required>
+            <input type="tel" id="phone" placeholder="Số điện thoại" required>
+            <input type="time" id="time" required>
+            <select id="food" required>
+                <option value="" disabled selected>Chọn món chính</option>
+                <option value="banh-xeo-tom">Bánh xèo tôm nhảy</option>
+                <option value="banh-xeo-thit">Bánh xèo thịt heo</option>
+                <option value="goi-cuon">Gỏi cuốn tôm thịt</option>
+                <option value="khac">Khác (Ghi chú bên dưới)</option>
+            </select>
+            <textarea id="notes" placeholder="Ghi chú thêm (VD: ít cay, nhiều rau...)"></textarea>
+            <button type="submit" class="submit-btn">Gửi Đơn</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Địa chỉ:</strong> 56 Hàng Bông, Hoàn Kiếm, Hà Nội</p>
+            <p><strong>Điện thoại:</strong> 0902 345 678</p>
+            <p><strong>Giờ mở cửa:</strong> 15:00 - 23:00</p>
+            <div class="socials">
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+        <p class="credit">Thiết kế bởi Minh Đỗ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
